@@ -179,3 +179,24 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+
+# Local editor settings
+.idea/
+*.iml
+.vscode/
+
+# Test and notebook caches
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environment and OS files
+.env
+.DS_Store
+Thumbs.db
