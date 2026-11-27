@@ -1,7 +1,6 @@
-from random import uniform
+def individual(length, bounds, rng):
+    lower, upper = bounds
+    return [rng.uniform(lower, upper) for _ in range(length)]
 
-def individual(length,min_value,max_value):
-    return [uniform(min_value,max_value) for x in range(length)]
-
-def population(count,length,min_value,max_value):
-    return [individual(length,min_value,max_value) for x in range(count)]
+def population(count, length, bounds, rng):
+    return [individual(length, bounds, rng) for _ in range(count)]
