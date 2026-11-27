@@ -5,7 +5,9 @@ def local_search(individual, objective_function, lower_bound, upper_bound,
         step_size = 0.01 * (upper_bound - lower_bound)
 
     current = individual[:]
+    evaluations = 0
     current_value = objective_function(current)
+    evaluations += 1
 
     for _ in range(max_iterations):
 
@@ -24,6 +26,7 @@ def local_search(individual, objective_function, lower_bound, upper_bound,
                 if lower_bound <= neighbor[i] <= upper_bound:
 
                     neighbor_value = objective_function(neighbor)
+                    evaluations += 1
 
                     if neighbor_value < best_value:
                         best_neighbor = neighbor
@@ -37,4 +40,4 @@ def local_search(individual, objective_function, lower_bound, upper_bound,
         if not improved:
             break
 
-    return current
+    return current,evaluations
