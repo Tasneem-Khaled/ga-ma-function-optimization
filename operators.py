@@ -41,6 +41,26 @@ def crossover_arithmetic(parent1,parent2,crossover_rate,crossover_rng):
             child2[index] = round(parent2[index] * alpha + parent1[index] * (1 - alpha),2)
     return child1,child2
 
+def crossover_uniform(parent1,parent2,crossover_rate,crossover_rng):
+    if len(parent1) != len(parent2):
+        raise ValueError("Parents must have the same length.")
+    if crossover_rng.random() > crossover_rate :
+        child1 = parent1[:]
+        child2 = parent2[:] 
+    else :
+        child1 = parent1[:]
+        child2 = parent2[:]
+        for index,x in enumerate(parent1):
+            alpha = crossover_rng.random()
+            if alpha > 0.5:
+                child1[index] = parent1[index]
+                child2[index] = parent2[index]
+            else :
+                child1[index] = parent2[index]
+                child2[index] = parent1[index]
+    return child1,child2
+
+
 def mutate (individual,low,high,sigma,mutation_rate,mutate_rng):
     mutated = individual[:]
     for index,x in enumerate(mutated):
@@ -50,7 +70,19 @@ def mutate (individual,low,high,sigma,mutation_rate,mutate_rng):
     return mutated
 
 
+def mutate_uniform (individual,low,high,mutation_rate,mutate_rng):
+    mutated = individual[:]
+    for index,x in enumerate(mutated):
+        if mutate_rng.random() < mutation_rate:
+            mutated[index] = mutate_rng.random() * (high-low) + low
+    return mutated
 
+def mutate_boundary (individual,low,high,mutation_rate,mutate_rng):
+    mutated = individual[:]
+    for index,x in enumerate(mutated):
+        if mutate_rng.random() < mutation_rate:
+            mutated[index] = mutate_rng.choice([low,high])
+    return mutated
 
 if __name__ == "__main__" :
     rng = random.Random(42)
@@ -60,19 +92,19 @@ if __name__ == "__main__" :
     p4 = [3,4,2,1.8]
 
     c1,c2 = crossover(p1,p2,0.9,rng)
+    print("crossover",c1,c2)
+    print("crossover",c1,c2)
     c3,c4 = crossover_two_point(p3,p4,0.9,rng)
-    c5,c6 = crossover_arithmetic(p3,p4,0.9,rng)
-    m1= mutate(c1,-5.12,5.12,0.5,0.1,rng)
-    m2 = mutate(c2,-5.12,5.12,0.5,0.1,rng)
-    m3= mutate(c1,-5.12,5.12,100,1,rng)
-    m4 = mutate(c2,-5.12,5.12,100,0,rng)
-    print("crossover",c1,c2)
-    print("crossover",c1,c2)
     print("crossover_two_point",c3,c4)
+    c5,c6 = crossover_arithmetic(p3,p4,0.9,rng)
     print("crossover_arithmetic",c5,c6)
+    m1= mutate(c1,-5.12,5.12,0.5,0.1,rng)
     print("mutated m1",m1)
+    m2 = mutate(c2,-5.12,5.12,0.5,0.1,rng)
     print("mutated m2",m2)
     print("mutated m2",m2)
     print("mutated m2",m2)
+    m3= mutate(c1,-5.12,5.12,100,1,rng)
     print("mutated m3",m3)
+    m4 = mutate(c2,-5.12,5.12,100,0,rng)
     print("mutated m4",m4)
