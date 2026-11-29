@@ -9,5 +9,5 @@ def tournament_selection(
     parents = []
     for _ in range(parents_num) :
         group = rng.sample(population ,tournament_size )
-        parents.append(max(group,key=fitness_fn)[:]) #independent copy
+        parents.append(min(group,key=fitness_fn)[:]) #independent copy
     return parents
