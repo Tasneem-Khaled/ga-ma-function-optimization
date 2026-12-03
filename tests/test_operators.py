@@ -1,5 +1,7 @@
-from operators import crossover , crossover_two_point, crossover_arithmetic, crossover_uniform
-from operators import mutate , mutate_uniform , mutate_boundary
+from operators import crossover 
+from operators_experiments import  crossover_two_point, crossover_arithmetic, crossover_uniform  , mutate_uniform , mutate_boundary
+
+from operators import mutate
 import random
 def test_crossover_length():
     rng=random.Random(42)
