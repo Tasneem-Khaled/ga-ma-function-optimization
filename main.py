@@ -1,15 +1,31 @@
-# from population import population
-# from engine import evolve, grade
-#
-# target = 371
-# p_count = 100
-# i_length = 5
-# i_min = 0
-# i_max = 100
-# p = population(p_count, i_length, i_min, i_max)
-# fitness_history = [grade(p, target),]
-# for i in range(100):
-#     p = evolve(p, target)
-#     fitness_history.append(grade(p, target))
-# for datum in fitness_history:
-#     print(datum)
+from config import BOUNDS, DIMENSIONS, POP_SIZE, SEEDS
+import random
+from population import initial_population , population
+
+from benchmarks.sphere import sphere
+from benchmarks.rosenbrock import rosenbrock
+from benchmarks.rastrigin import rastrigin
+from benchmarks.ackley import ackley
+from benchmarks.griewank import griewank
+from benchmarks.schwefel import schwefel
+
+FUNCTIONS = {
+    "sphere": sphere,
+    "rosenbrock": rosenbrock,
+    "rastrigin": rastrigin,
+    "ackley": ackley,
+    "griewank": griewank,
+    "schwefel": schwefel,
+}
+
+def main():
+    for func_name, func in FUNCTIONS.items():
+        for seed in SEEDS:
+            rng = random.Random(seed)
+            pop = population(POP_SIZE, DIMENSIONS, BOUNDS[func_name], rng)
+            ga_pop = [ind[:] for ind in pop]
+            ma_pop = [ind[:] for ind in pop]
+            print(func_name, seed, len(ga_pop), len(ma_pop))
+
+if __name__ == "__main__":
+    main()
