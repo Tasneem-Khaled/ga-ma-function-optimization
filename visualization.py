@@ -26,12 +26,12 @@ def plot_convergence(results, function_name):
     start = max(
         run["evaluations_over_gens"][0]
         for run in all_runs
-    )  # Maximum starting point across experiments
+    )  #max point of the experiments
 
     end = min(
         run["evaluations_over_gens"][-1]
         for run in all_runs
-    )  # Minimum ending point across experiments
+    )  #min point of the experiments
 
     evaluation_points = np.linspace(start, end, 200)
 
