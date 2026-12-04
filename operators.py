@@ -18,7 +18,7 @@ def mutate (individual,low,high,sigma,mutation_rate,mutate_rng):
     for index,x in enumerate(mutated):
         if mutate_rng.random() < mutation_rate:
             new_value = mutated[index] + mutate_rng.gauss(0,sigma)
-            mutated[index] = max(low,min(high,new_value)),2
+            mutated[index] = max(low,min(high,new_value))
     return mutated
 
 
