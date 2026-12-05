@@ -15,6 +15,11 @@ from benchmarks.ackley import ackley
 from benchmarks.griewank import griewank
 from benchmarks.schwefel import schwefel
 
+from visualization import (
+    plot_convergence,
+    plot_fitness_comparison
+)
+
 FUNCTIONS = {
     "sphere": sphere,
     "rosenbrock": rosenbrock,
@@ -57,6 +62,13 @@ def run_comparison(func_name,func,seed,ga_pop,ma_pop):
             "execution_time":execution_time})
     return results
 
+def show_visualizations(results):
+    plot_fitness_comparison(results)
+
+    for function_name in FUNCTIONS:
+        plot_convergence(results, function_name)
+
+
 def main():
     results = []
     for func_name,func in FUNCTIONS.items():
@@ -75,3 +87,4 @@ def main():
 if __name__ == "__main__":
     results = main()
     print("Total runs:",len(results))
+    show_visualizations(results)
