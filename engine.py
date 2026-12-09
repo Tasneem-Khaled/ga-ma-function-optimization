@@ -4,8 +4,10 @@ import time
 import random
 
 from selection import tournament_selection
-from operators import crossover,mutate
-from tests.operators_experiments import mutate_uniform,mutate_boundary,crossover_two_point,crossover_arithmetic,crossover_uniform
+# from operators import crossover,mutate
+# from tests.operators_experiments import mutate_uniform,mutate_boundary,crossover_two_point,crossover_arithmetic,crossover_uniform
+from operators import mutate, crossover_arithmetic
+from tests.operators_experiments import crossover, mutate_uniform, mutate_boundary, crossover_two_point, crossover_uniform
 from local_search import local_search
 
 def fitness(objective_func, population):
