@@ -1,8 +1,10 @@
+
 import sys 
 import os 
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from operators import crossover ,mutate
-from operators_experiments import  crossover_two_point, crossover_arithmetic, crossover_uniform  , mutate_uniform , mutate_boundary
+from operators import  crossover_arithmetic,mutate
+from benchmarks.rastrigin import rastrigin
+from operators_experiments import  crossover_two_point, crossover, crossover_uniform  , mutate_uniform , mutate_boundary
 import random
 
 if __name__ == "__main__" :
@@ -52,4 +54,31 @@ if __name__ == "__main__" :
     print("mutate boundary for c1 =  [-0.9, 4]  : m1 = ",m7, "rate = 0.0, low bound = -5, high bound = 5 ")
     m8 = mutate_boundary(c1,-5,5,1.0,rng)
     print("mutate boundary for c1 =  [-0.9, 4]  : m1 = ",m8, "rate = 1.0, low bound = -5, high bound = 5 ")
-    
+
+
+
+    parent1 = [-1.0,1.0]
+    parent2 = [0.5,0.5]
+    child1,child2 = crossover(parent1,parent2,1.0,rng)
+    min1 = rastrigin(child1)
+    print("fitness on crossover",min1)
+    child3,child4 = crossover_arithmetic(parent1,parent2,1.0,rng)
+    min2 = rastrigin(child3)
+    print("fitness on crossover_arithmetic",min2)
+    child5,child6 = crossover_two_point(parent1,parent2,1.0,rng)
+    min3 = rastrigin(child5)
+    print("fitness on crossover_two_point",min3)
+    child7,child8 = crossover_uniform(parent1,parent2,1.0,rng)
+    min4 = rastrigin(child7)
+    print("fitness on crossover_uniform",min4)
+    children1 = [3,1.2]
+    mu1 = mutate(children1,-5,5,0.5,1,rng)
+    r1 = rastrigin(mu1)
+    print("fitness on mutate",r1)
+    mu2 = mutate_boundary(children1,-5,5,1,rng)
+    r2 = rastrigin(mu2)
+    print("fitness on mutate",r2)
+    mu3 = mutate_uniform(children1,-5,5,1,rng)
+    r3 = rastrigin(mu3)
+    print("fitness on mutate",r3)
+
