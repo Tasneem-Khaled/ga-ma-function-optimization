@@ -14,19 +14,16 @@ def crossover_two_point(parent1,parent2,crossover_rate,crossover_rng):
         child2 = parent2[:point_1] + parent1[point_1:point_2] + parent2[point_2:]
     return child1,child2
 
-def crossover_arithmetic(parent1,parent2,crossover_rate,crossover_rng):
+def crossover(parent1,parent2,crossover_rate,crossover_rng):
     if len(parent1) != len(parent2):
         raise ValueError("Parents must have the same length.")
-    if crossover_rng.random() > crossover_rate :
+    if crossover_rng.random() > crossover_rate or len(parent1) <= 1:
         child1 = parent1[:]
         child2 = parent2[:] 
     else :
-        child1 = parent1[:]
-        child2 = parent2[:]
-        alpha = crossover_rng.random()
-        for index,x in enumerate(parent1):
-            child1[index] = round(parent1[index] * alpha + parent2[index] * (1 - alpha),2)
-            child2[index] = round(parent2[index] * alpha + parent1[index] * (1 - alpha),2)
+        point = int(crossover_rng.random() * (len(parent1)-1)) + 1
+        child1 = parent1[:point] + parent2[point:]
+        child2 = parent2[:point] + parent1[point:]
     return child1,child2
 
 def crossover_uniform(parent1,parent2,crossover_rate,crossover_rng):

@@ -173,6 +173,6 @@ def test_crossover_arithmetic_range():
     p1 = [1,2,5,6]
     p2 = [3,4,7,8]
     c1,c2=crossover_arithmetic(p1,p2,1,rng)
-    assert all(x >= min(p1[index],p2[index]) 
-    and x <= max(p1[index],p2[index]) for index,x in enumerate(c1)) and all(x >= min(p1[index],p2[index]) 
-    and x <= max(p1[index],p2[index]) for index,x in enumerate(c2))
+    assert all(x >= min(p1[idx],p2[idx]) 
+    and x <= max(p1[idx],p2[idx]) for idx,x in enumerate(c1)) and all(x >= min(p1[idx],p2[idx]) 
+    and x <= max(p1[idx],p2[idx]) for idx,x in enumerate(c2))
