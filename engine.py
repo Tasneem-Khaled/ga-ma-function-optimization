@@ -1,52 +1,135 @@
-# from random import randint, random
-#
-#
-# def fitness(individual, target):
-#     total= sum(individual)
-#     return abs(target-total)
-#
-#
-# def grade(pop, target):
-#     # total fitness for whole population
-#     total_pop = [fitness(x, target) for x in pop]
-#     return sum(total_pop) / (len(pop) * 1.0)
-#
-#
-# def evolve(pop, target, retain=0.2, random_select=0.05, mutate=0.01):
-#     graded = [ (fitness(x, target), x) for x in pop] # [(188, [1,2]) ...]
-#     graded = [ x[1] for x in sorted(graded)]
-#     retain_length = int(len(graded)*retain)
-#     parents = graded[:retain_length]
-#
-#     # randomly add other individuals to promote genetic diversity
-#     for individual in graded[retain_length:]: #80%
-#         if random_select > random():
-#             parents.append(individual)
-#
-#     # mutate some individuals
-#     for individual in parents:
-#         if mutate > random():#  [100,20,30,10,5]
-#             pos_to_mutate = randint(0, len(individual)-1)# [0-4]
-#             # this mutation is not ideal, because it
-#             # restricts the range of possible values,
-#             # but the function is unaware of the min/max
-#             # values used to create the individuals,
-#             individual[pos_to_mutate] = randint(
-#                 min(individual), max(individual))
-#
-#     # crossover parents to create children
-#     parents_length = len(parents) # 24
-#     desired_length = len(pop) - parents_length # 76
-#     children = []
-#     while len(children) < desired_length:
-#         male = randint(0, parents_length-1) # sol1
-#         female = randint(0, parents_length-1) # sol2
-#         if male != female:
-#             male = parents[male] # [1,2,3,4,5]
-#             female = parents[female] # [10,20,30,40,50]
-#             half = round(len(male) / 2)
-#             child = male[:half] + female[half:]
-#             children.append(child)# [1,2,30,40,50]
-#
-#     parents.extend(children)
-#     return parents
+import copy
+
+import time
+import random
+
+from selection import tournament_selection
+# from operators import crossover,mutate
+# from tests.operators_experiments import mutate_uniform,mutate_boundary,crossover_two_point,crossover_arithmetic,crossover_uniform
+from operators import mutate, crossover_arithmetic
+from tests.operators_experiments import crossover, mutate_uniform, mutate_boundary, crossover_two_point, crossover_uniform
+from local_search import local_search
+
+def fitness(objective_func, population):
+    return [objective_func(x) for x in population]
+
+def elitism(population, scores, elitism_rate):
+    graded = sorted([(scores[i], population[i]) for i in range(len(population))])
+    elitism_individuals = int(len(population) * elitism_rate)
+    return [individual[1].copy() for individual in graded[:elitism_individuals]] # best individuals mn el population
+
+def evolve(population, scores, objective_func, elitism_rate, tournament_size, low, high, sigma, mutation_rate,crossover_rate, rng,
+           #MA parameters
+           use_local_search=False, step_size=None, max_iterations=3,crossover_method="single_point",mutation_method="gaussian"
+           ,local_search_rate=1.0,local_search_func=local_search):
+    elites = elitism(population, scores, elitism_rate)
+    children_count = len(population) - len(elites)
+    children = []
+    evaluations = 0
+    local_search_indices = []
+
+    if use_local_search:
+        local_search_count = int(children_count * local_search_rate)
+        local_search_indices = rng.sample(range(children_count), local_search_count)
+
+    while len(children) < children_count:
+        parents = tournament_selection(population, lambda x:scores[population.index(x)], 2, tournament_size,rng)   #adding rng here after fatma's edit
+        parent1, parent2 = parents #packing and unpacking tuples ;)
+        if crossover_method == "single_point":
+            child1, child2 = crossover(parent1,parent2,crossover_rate,rng)
+        elif crossover_method == "two_point":
+            child1, child2 = crossover_two_point(parent1,parent2,crossover_rate,rng)
+        elif crossover_method == "arithmetic":
+            child1, child2 = crossover_arithmetic(parent1,parent2,crossover_rate,rng)
+        elif crossover_method == "uniform":
+            child1, child2 = crossover_uniform(parent1,parent2,crossover_rate,rng)
+        else:
+            raise ValueError("Invalid crossover method")
+        # mutated_child1 = mutate(child1,low, high, sigma,mutation_rate,rng)
+        # mutated_child2 = mutate(child2,low, high, sigma, mutation_rate,rng)
+        if mutation_method == "gaussian":
+            mutated_child1 = mutate(child1, low, high, sigma,mutation_rate,rng)
+            mutated_child2 = mutate(child2, low, high, sigma,mutation_rate,rng)
+        elif mutation_method == "uniform":
+            mutated_child1 = mutate_uniform(child1,low, high,mutation_rate,rng)
+            mutated_child2 = mutate_uniform(child2, low, high,mutation_rate,rng)
+        elif mutation_method == "boundary":
+            mutated_child1 = mutate_boundary(child1, low, high,mutation_rate,rng)
+            mutated_child2 = mutate_boundary(child2,low, high,mutation_rate,rng)
+
+        else:
+            raise ValueError("Invalid mutation method")
+        # children.append(mutated_child1)
+        # children.append(mutated_child2)
+        # adding local search (extra step for ma algo)
+        for mutated_child in [mutated_child1, mutated_child2]:
+            if len(children) == children_count:
+                break
+
+            if len(children) in local_search_indices:
+                # improved_child, local_ev = local_search(mutated_child, objective_func,low, high, step_size, max_iterations)
+                improved_child, local_ev = local_search_func(mutated_child, objective_func,low, high, step_size, max_iterations)
+                evaluations += local_ev
+                children.append(improved_child)
+            else:
+                children.append(mutated_child)
+
+    return (elites + children[:children_count]), evaluations
+
+def run_algorithm(population, objective_func,generations, elitism_rate,tournament_size, low, high,sigma, mutation_rate,
+                  # if ma algo
+                  use_local_search=False,step_size=None, max_iterations=3,max_evaluations=None,crossover_rate=0.9,rng=None,
+                  crossover_method="single_point",mutation_method="gaussian",
+                  local_search_rate=1.0,local_search_func=local_search,initial_evaluations=0,local_search_max_evals=None):
+    if rng is None:
+        rng = random.Random()
+    if not 0 <= local_search_rate <= 1:
+        raise ValueError("invalid local search rate")
+    if initial_evaluations < 0:
+        raise ValueError("invalid initial evaluations")
+    if max_evaluations is not None:
+        if initial_evaluations + len(population) > max_evaluations:
+            raise ValueError("evaluation budget is too small")
+
+    population = copy.deepcopy(population)
+    start = time.perf_counter()
+    scores = fitness(objective_func, population)
+    evaluations = initial_evaluations + len(population)
+    best_fitness = min(scores)
+    best_individual = population[scores.index(best_fitness)].copy()
+    best_over_gens = [best_fitness]
+    evaluations_over_gens = [evaluations]
+    gen_cost = len(population)
+
+    if use_local_search:
+        children_count = len(population) - int(len(population) * elitism_rate)
+        local_search_count = int(children_count * local_search_rate)
+        if local_search_count > 0 and max_evaluations is not None:
+            if local_search_func == local_search:
+                local_cost = 1 + 2 * len(population[0]) * max_iterations
+            else:
+                if local_search_max_evals is None or local_search_max_evals < 1:
+                    raise ValueError("Specify local search evaluation cost")
+                local_cost = local_search_max_evals
+            gen_cost += local_search_count * local_cost
+
+    for i in range(generations):
+        if max_evaluations is not None:
+            if evaluations + gen_cost > max_evaluations:
+                break
+        population,local_ev = evolve(population, scores, objective_func,elitism_rate, tournament_size,low, high, sigma, mutation_rate,crossover_rate,rng,use_local_search, step_size, max_iterations,
+        crossover_method,mutation_method, local_search_rate,local_search_func)
+        evaluations += local_ev
+        scores = fitness(objective_func, population)
+        evaluations += len(population)
+        current_best = min(scores)
+        if current_best < best_fitness:
+            best_fitness = current_best
+            best_individual = population[scores.index(current_best)].copy()
+
+        best_over_gens.append(best_fitness)
+        evaluations_over_gens.append(evaluations)
+
+    end= time.perf_counter()
+    execution_time = end - start
+    return best_individual, best_fitness, best_over_gens, evaluations,evaluations_over_gens, execution_time

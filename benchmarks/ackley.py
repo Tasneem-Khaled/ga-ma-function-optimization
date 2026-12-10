@@ -1,7 +1,11 @@
 import math
+BOUNDS = (-5, 10)
+REFERENCE_F = 0.0
 
-
+def reference_x(d):
+    return [0.0] * d
 def ackley(x):
+
     n = len(x)
 
     sum_squares = sum(xi ** 2 for xi in x)
@@ -14,6 +18,7 @@ def ackley(x):
 
     return term1 + term2 + 20 + math.e
 
+
 print(ackley([0, 0]))
 print(ackley([2, 3]))
-print(ackley([1, 1]))   
+print(ackley([1, 1]))
