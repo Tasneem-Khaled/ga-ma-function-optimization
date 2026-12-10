@@ -1,5 +1,5 @@
 def local_search(individual, objective_function, lower_bound, upper_bound,
-                 step_size=None, max_iterations=3):
+                step_size=None, max_iterations=3):
 
     if step_size is None:
         step_size = 0.01 * (upper_bound - lower_bound)

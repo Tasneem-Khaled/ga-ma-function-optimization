@@ -9,7 +9,7 @@ def reference_x(d):
 
 def rosenbrock(x: list[float]) -> float:
     return sum(100.0 * (x[i + 1] - x[i] ** 2) ** 2 + (1.0 - x[i]) ** 2
-               for i in range(len(x) - 1))
+    for i in range(len(x) - 1))
 
 
 if __name__ == "__main__":
