@@ -17,7 +17,13 @@ from benchmarks.schwefel import schwefel
 
 from visualization import (
     plot_convergence,
-    plot_fitness_comparison
+    plot_fitness_comparison,
+    plot_algorithm_convergence,
+    summarize_results,
+    plot_execution_time,
+    plot_evaluations_comparison,
+    export_results_csv,
+    export_results_json
 )
 
 FUNCTIONS = {
@@ -64,10 +70,17 @@ def run_comparison(func_name,func,seed,ga_pop,ma_pop):
 
 def show_visualizations(results):
     plot_fitness_comparison(results)
-
+    summary = summarize_results(results)
+    print("\nStatistical Summary:")
+    print(summary)
+    #visualizations for each benchmark function
     for function_name in FUNCTIONS:
         plot_convergence(results, function_name)
-
+        plot_algorithm_convergence(results, function_name)
+        plot_execution_time(results, function_name)
+        plot_evaluations_comparison(results, function_name)
+    export_results_csv(results)
+    export_results_json(results)
 
 def main():
     results = []
