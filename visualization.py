@@ -17,7 +17,7 @@ def plot_convergence(results, function_name):
     if start >= end:
         raise ValueError(f"No common evaluation range for {function_name}")
 
-    evaluation_points = np.linspace(start, end, 200)
+    evaluation_points = np.unique([v for r in all_runs for v in r["evaluations_over_gens"] if start <= v <= end])
     plt.figure(figsize=(10, 6))
 
     for algorithm, runs in [("GA", ga_runs), ("MA", ma_runs)]:
@@ -27,15 +27,16 @@ def plot_convergence(results, function_name):
             fitness = np.asarray(run["best_over_gens"])
             if len(evaluations) != len(fitness) or np.any(np.diff(evaluations) < 0):
                 raise ValueError(f"Invalid convergence history for {algorithm} - {function_name}")
-            curves.append(np.interp(evaluation_points, evaluations, fitness))
+            indices = np.searchsorted(evaluations, evaluation_points, side="right") - 1
+            curves.append(fitness[np.clip(indices, 0, len(fitness) - 1)])
 
         curves = np.asarray(curves)
         median_fitness = np.median(curves, axis=0)
         lower_bound = np.percentile(curves, 25, axis=0)
         upper_bound = np.percentile(curves, 75, axis=0)
 
-        plt.plot(evaluation_points, median_fitness, label=f"{algorithm} Median")
-        plt.fill_between(evaluation_points, lower_bound, upper_bound, alpha=0.2, label=f"{algorithm} IQR")
+        plt.step(evaluation_points, median_fitness, where="post", label=f"{algorithm} Median")
+        plt.fill_between(evaluation_points, lower_bound, upper_bound, step="post", alpha=0.2, label=f"{algorithm} IQR")
 
     plt.xlabel("Function Evaluations")
     plt.ylabel("Best Fitness")

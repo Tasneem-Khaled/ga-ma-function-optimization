@@ -3,12 +3,13 @@ import random
 def crossover_two_point(parent1,parent2,crossover_rate,crossover_rng):
     if len(parent1) != len(parent2):
         raise ValueError("Parents must have the same length.")
+    if len(parent1) < 3:
+        raise ValueError("Two-point crossover needs at least 3 genes")
     if crossover_rng.random() > crossover_rate :
         child1 = parent1[:]
         child2 = parent2[:] 
     else :
-        point_1 = int(crossover_rng.random() * (int(len(parent1)/2)-1)) + 1
-        point_2 = int(crossover_rng.random() * (len(parent1) - (point_1 + 1) )) + point_1 + 1 
+        point_1,point_2 = sorted(crossover_rng.sample(range(1,len(parent1)),2))
         
         child1 = parent1[:point_1] + parent2[point_1:point_2] + parent1[point_2:]
         child2 = parent2[:point_1] + parent1[point_1:point_2] + parent2[point_2:]
@@ -51,7 +52,7 @@ def mutate_uniform (individual,low,high,mutation_rate,mutate_rng):
     mutated = individual[:]
     for index,x in enumerate(mutated):
         if mutate_rng.random() < mutation_rate:
-            mutated[index] = round(mutate_rng.random() * (high-low) + low,2)
+            mutated[index] = mutate_rng.uniform(low,high)
     return mutated
 
 def mutate_boundary (individual,low,high,mutation_rate,mutate_rng):
@@ -62,6 +63,7 @@ def mutate_boundary (individual,low,high,mutation_rate,mutate_rng):
     return mutated
 
 if __name__ == "__main__" :
+    from operators import crossover_arithmetic
     rng = random.Random(42)
     p1 =[-0.9,1]
     p2 = [0.5,4]
