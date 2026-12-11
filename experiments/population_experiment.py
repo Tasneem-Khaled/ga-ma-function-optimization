@@ -89,7 +89,6 @@ def run_one(func_name, func, count, method, algorithm, use_local_search, seed,
     )
 
    
-    initial_best = min(func(ind) for ind in start_pop)
 
    
     ga_pop = [ind[:] for ind in start_pop]
@@ -116,6 +115,8 @@ def run_one(func_name, func, count, method, algorithm, use_local_search, seed,
         local_search_rate=LS_FRACTION,
         initial_evaluations=initial_evaluations,
     )
+
+    initial_best = best_over_gens[0]
 
     return {
         "function": func_name,

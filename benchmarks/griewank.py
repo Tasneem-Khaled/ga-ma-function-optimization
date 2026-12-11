@@ -13,6 +13,7 @@ def griewank(x):
         product *= math.cos(xi / math.sqrt(i))
     return 1 + (summation / 4000) - product
 # %%
-print(griewank([2, 1])) #parent testcase
-print(griewank([0.5, 0])) # improved child with mutation & local search
-print(griewank([0, 0])) # optimal (global min)
+if __name__ == "__main__":
+    print(griewank([2, 1])) #parent testcase
+    print(griewank([0.5, 0])) # improved child with mutation & local search
+    print(griewank([0, 0])) # optimal (global min)

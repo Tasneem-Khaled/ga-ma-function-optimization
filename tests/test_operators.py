@@ -1,5 +1,5 @@
-from operators import crossover 
-from operators_experiments import  crossover_two_point, crossover_arithmetic, crossover_uniform  , mutate_uniform , mutate_boundary
+from operators import crossover_arithmetic
+from tests.operators_experiments import crossover, crossover_two_point, crossover_uniform, mutate_uniform, mutate_boundary
 
 from operators import mutate
 import random

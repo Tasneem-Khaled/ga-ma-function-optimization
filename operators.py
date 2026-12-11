@@ -11,8 +11,8 @@ def crossover_arithmetic(parent1,parent2,crossover_rate,crossover_rng):
         child2 = parent2[:]
         alpha = crossover_rng.random()
         for index,x in enumerate(parent1):
-            child1[index] = round(parent1[index] * alpha + parent2[index] * (1 - alpha),2)
-            child2[index] = round(parent2[index] * alpha + parent1[index] * (1 - alpha),2)
+            child1[index] = parent1[index] * alpha + parent2[index] * (1 - alpha)
+            child2[index] = parent2[index] * alpha + parent1[index] * (1 - alpha)
     return child1,child2
 
 
@@ -26,6 +26,7 @@ def mutate (individual,low,high,sigma,mutation_rate,mutate_rng):
 
 
 if __name__ == "__main__" :
+    from tests.operators_experiments import crossover
     rng = random.Random(42)
     p1 =[-0.9,1]
     p2 = [0.5,4]
@@ -42,6 +43,6 @@ if __name__ == "__main__" :
     print("mutated m2",m2)
     print("mutated m2",m2)
     m3= mutate(c1,-5.12,5.12,100,1,rng)
-    print("mutated m3",m3)
     m4 = mutate(c2,-5.12,5.12,100,0,rng)
+    print("mutated m3",m3)
     print("mutated m4",m4)

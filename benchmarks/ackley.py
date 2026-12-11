@@ -19,6 +19,7 @@ def ackley(x):
     return term1 + term2 + 20 + math.e
 
 
-print(ackley([0, 0]))
-print(ackley([2, 3]))
-print(ackley([1, 1]))
+if __name__ == "__main__":
+    print(ackley([0, 0]))
+    print(ackley([2, 3]))
+    print(ackley([1, 1]))

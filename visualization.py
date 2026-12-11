@@ -33,28 +33,46 @@ def plot_convergence(results, function_name):
         for run in all_runs
     )  #min point of the experiments
 
+<<<<<<< Updated upstream
     evaluation_points = np.linspace(start, end, 200)
 
+=======
+    evaluation_points = np.unique([v for r in all_runs for v in r["evaluations_over_gens"] if start <= v <= end])
+>>>>>>> Stashed changes
     plt.figure(figsize=(10, 6))
 
     for algorithm, runs in [("GA", ga_runs), ("MA", ma_runs)]:
         all_curves = []
 
         for run in runs:
+<<<<<<< Updated upstream
             curve = np.interp(
                 evaluation_points,
                 run["evaluations_over_gens"],
                 run["best_over_gens"]
             )
             all_curves.append(curve)
+=======
+            evaluations = np.asarray(run["evaluations_over_gens"])
+            fitness = np.asarray(run["best_over_gens"])
+            if len(evaluations) != len(fitness) or np.any(np.diff(evaluations) < 0):
+                raise ValueError(f"Invalid convergence history for {algorithm} - {function_name}")
+            indices = np.searchsorted(evaluations, evaluation_points, side="right") - 1
+            curves.append(fitness[np.clip(indices, 0, len(fitness) - 1)])
+>>>>>>> Stashed changes
 
         mean_fitness = np.mean(all_curves, axis=0)
 
+<<<<<<< Updated upstream
         plt.plot(
             evaluation_points,
             mean_fitness,
             label=algorithm
         )
+=======
+        plt.step(evaluation_points, median_fitness, where="post", label=f"{algorithm} Median")
+        plt.fill_between(evaluation_points, lower_bound, upper_bound, step="post", alpha=0.2, label=f"{algorithm} IQR")
+>>>>>>> Stashed changes
 
     plt.xlabel("Function Evaluations")
     plt.ylabel("Best Fitness")
