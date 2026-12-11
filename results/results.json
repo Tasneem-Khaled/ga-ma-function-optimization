@@ -413,11 +413,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08170170000084909
-=======
-        "execution_time": 0.1212545999987924
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -611,11 +607,7 @@
             9795,
             9906
         ],
-<<<<<<< HEAD
         "execution_time": 0.04877189999388065
-=======
-        "execution_time": 0.06838730000163196
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -1031,11 +1023,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.0815428999994765
-=======
-        "execution_time": 0.07785609999700682
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -1235,11 +1223,7 @@
             9804,
             9915
         ],
-<<<<<<< HEAD
         "execution_time": 0.04957049999939045
-=======
-        "execution_time": 0.0712667000007059
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -1655,11 +1639,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.0806317999958992
-=======
-        "execution_time": 0.14000490000034915
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -1853,11 +1833,7 @@
             9743,
             9870
         ],
-<<<<<<< HEAD
         "execution_time": 0.04765729999780888
-=======
-        "execution_time": 0.07152100000166683
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -2273,11 +2249,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08068249999632826
-=======
-        "execution_time": 0.11216440000134753
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -2471,11 +2443,7 @@
             9811,
             9910
         ],
-<<<<<<< HEAD
         "execution_time": 0.04769289999967441
-=======
-        "execution_time": 0.06008979999751318
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -2891,11 +2859,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08098590000008699
-=======
-        "execution_time": 0.0800872999971034
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -3089,11 +3053,7 @@
             9755,
             9870
         ],
-<<<<<<< HEAD
         "execution_time": 0.04791280000063125
-=======
-        "execution_time": 0.05882760000167764
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -3509,11 +3469,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.07814630000211764
-=======
-        "execution_time": 0.11155819999839878
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -3707,11 +3663,7 @@
             9759,
             9862
         ],
-<<<<<<< HEAD
         "execution_time": 0.04809389999718405
-=======
-        "execution_time": 0.0552337000008265
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -4127,11 +4079,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08131899999716552
-=======
-        "execution_time": 0.08643459999802872
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -4327,11 +4275,7 @@
             9778,
             9885
         ],
-<<<<<<< HEAD
         "execution_time": 0.04811869999684859
-=======
-        "execution_time": 0.06819869999890216
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -4747,11 +4691,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08053620000282535
-=======
-        "execution_time": 0.10577929999999469
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -4945,11 +4885,7 @@
             9751,
             9854
         ],
-<<<<<<< HEAD
         "execution_time": 0.04774390000238782
-=======
-        "execution_time": 0.05493679999926826
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -5365,11 +5301,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08134720000089146
-=======
-        "execution_time": 0.12635579999914626
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -5561,11 +5493,7 @@
             9828,
             9931
         ],
-<<<<<<< HEAD
         "execution_time": 0.05003179999766871
-=======
-        "execution_time": 0.0834932999969169
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -5981,11 +5909,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.0811598000000231
-=======
-        "execution_time": 0.1677209999979823
->>>>>>> main
     },
     {
         "function": "sphere",
@@ -6179,11 +6103,7 @@
             9795,
             9898
         ],
-<<<<<<< HEAD
         "execution_time": 0.048264800003380515
-=======
-        "execution_time": 0.11306880000120145
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -6599,11 +6519,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08850869999878341
-=======
-        "execution_time": 0.13428139999814448
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -6789,11 +6705,7 @@
             9795,
             9906
         ],
-<<<<<<< HEAD
         "execution_time": 0.055054299999028444
-=======
-        "execution_time": 0.05224160000216216
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -7209,11 +7121,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08839730000181589
-=======
-        "execution_time": 0.08730429999923217
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -7397,11 +7305,7 @@
             9778,
             9873
         ],
-<<<<<<< HEAD
         "execution_time": 0.054693999998562504
-=======
-        "execution_time": 0.07608470000195666
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -7817,11 +7721,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08876109999982873
-=======
-        "execution_time": 0.11721409999881871
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -8013,11 +7913,7 @@
             9749,
             9856
         ],
-<<<<<<< HEAD
         "execution_time": 0.0546364000038011
-=======
-        "execution_time": 0.0655345999985002
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -8433,11 +8329,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08831130000180565
-=======
-        "execution_time": 0.09426439999879221
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -8627,11 +8519,7 @@
             9752,
             9871
         ],
-<<<<<<< HEAD
         "execution_time": 0.05491260000417242
-=======
-        "execution_time": 0.09841600000072503
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -9047,11 +8935,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08802039999864064
-=======
-        "execution_time": 0.1217289999985951
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -9239,11 +9123,7 @@
             9797,
             9900
         ],
-<<<<<<< HEAD
         "execution_time": 0.0547424000033061
-=======
-        "execution_time": 0.04787880000003497
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -9659,11 +9539,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08844210000097519
-=======
-        "execution_time": 0.08343600000080187
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -9849,11 +9725,7 @@
             9743,
             9850
         ],
-<<<<<<< HEAD
         "execution_time": 0.05425399999512592
-=======
-        "execution_time": 0.05719350000072154
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -10269,11 +10141,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08774079999420792
-=======
-        "execution_time": 0.10456390000035753
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -10455,11 +10323,7 @@
             9734,
             9853
         ],
-<<<<<<< HEAD
         "execution_time": 0.05388410000159638
-=======
-        "execution_time": 0.08365450000201236
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -10875,11 +10739,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08877879999636207
-=======
-        "execution_time": 0.19331790000069304
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -11067,11 +10927,7 @@
             9826,
             9921
         ],
-<<<<<<< HEAD
         "execution_time": 0.0541427999996813
-=======
-        "execution_time": 0.10995029999685357
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -11487,11 +11343,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08799189999990631
-=======
-        "execution_time": 0.15812929999810876
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -11675,11 +11527,7 @@
             9762,
             9877
         ],
-<<<<<<< HEAD
         "execution_time": 0.05362779999995837
-=======
-        "execution_time": 0.10430989999804297
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -12095,11 +11943,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.0883243999996921
-=======
-        "execution_time": 0.13215020000279765
->>>>>>> main
     },
     {
         "function": "rosenbrock",
@@ -12285,11 +12129,7 @@
             9715,
             9834
         ],
-<<<<<<< HEAD
         "execution_time": 0.05431210000097053
-=======
-        "execution_time": 0.13293369999882998
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -12705,11 +12545,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08522910000465345
-=======
-        "execution_time": 0.3690042000016547
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -12907,11 +12743,7 @@
             9796,
             9891
         ],
-<<<<<<< HEAD
         "execution_time": 0.05279829999926733
-=======
-        "execution_time": 0.13053779999972903
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -13327,11 +13159,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.0854884000000311
-=======
-        "execution_time": 0.18141140000079758
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -13535,11 +13363,7 @@
             9766,
             9869
         ],
-<<<<<<< HEAD
         "execution_time": 0.05450310000014724
-=======
-        "execution_time": 0.12547110000014072
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -13955,11 +13779,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08465889999934006
-=======
-        "execution_time": 0.246833000001061
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -14157,11 +13977,7 @@
             9763,
             9862
         ],
-<<<<<<< HEAD
         "execution_time": 0.052020399998582434
-=======
-        "execution_time": 0.14136839999991935
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -14577,11 +14393,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08542209999723127
-=======
-        "execution_time": 0.17936890000055428
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -14779,11 +14591,7 @@
             9770,
             9889
         ],
-<<<<<<< HEAD
         "execution_time": 0.05378990000463091
-=======
-        "execution_time": 0.08898760000010952
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -15199,11 +15007,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08657959999982268
-=======
-        "execution_time": 0.48643599999923026
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -15401,11 +15205,7 @@
             9716,
             9847
         ],
-<<<<<<< HEAD
         "execution_time": 0.05278869999892777
-=======
-        "execution_time": 0.19040610000229208
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -15821,11 +15621,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.0847700000012992
-=======
-        "execution_time": 0.1934279000015522
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -16025,11 +15821,7 @@
             9784,
             9887
         ],
-<<<<<<< HEAD
         "execution_time": 0.05255130000296049
-=======
-        "execution_time": 0.13324850000208244
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -16445,11 +16237,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08540650000213645
-=======
-        "execution_time": 0.3569323000010627
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -16649,11 +16437,7 @@
             9824,
             9919
         ],
-<<<<<<< HEAD
         "execution_time": 0.053463900003407616
-=======
-        "execution_time": 0.15822060000209603
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -17069,11 +16853,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08542250000027707
-=======
-        "execution_time": 0.3171232000022428
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -17271,11 +17051,7 @@
             9737,
             9856
         ],
-<<<<<<< HEAD
         "execution_time": 0.052438899998378474
-=======
-        "execution_time": 0.25978140000006533
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -17691,11 +17467,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08568100000411505
-=======
-        "execution_time": 0.30573130000266246
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -17893,11 +17665,7 @@
             9804,
             9923
         ],
-<<<<<<< HEAD
         "execution_time": 0.053159300005063415
-=======
-        "execution_time": 0.1600694000007934
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -18313,11 +18081,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.08588169999711681
-=======
-        "execution_time": 0.23044579999987036
->>>>>>> main
     },
     {
         "function": "rastrigin",
@@ -18515,11 +18279,7 @@
             9761,
             9864
         ],
-<<<<<<< HEAD
         "execution_time": 0.05217109999648528
-=======
-        "execution_time": 0.07798339999862947
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -18935,11 +18695,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.10239659999933792
-=======
-        "execution_time": 0.152070600001025
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -19139,11 +18895,7 @@
             9804,
             9919
         ],
-<<<<<<< HEAD
         "execution_time": 0.07067400000232738
-=======
-        "execution_time": 0.19021839999913936
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -19559,11 +19311,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.10180289999698289
-=======
-        "execution_time": 0.29982860000018263
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -19767,11 +19515,7 @@
             9795,
             9894
         ],
-<<<<<<< HEAD
         "execution_time": 0.0706311999965692
-=======
-        "execution_time": 0.22018110000135493
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -20187,11 +19931,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.10169809999933932
-=======
-        "execution_time": 0.36123349999979837
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -20391,11 +20131,7 @@
             9820,
             9931
         ],
-<<<<<<< HEAD
         "execution_time": 0.07028719999652822
-=======
-        "execution_time": 0.2297928999978467
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -20811,11 +20547,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.10262970000621863
-=======
-        "execution_time": 0.2666489000002912
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -21013,11 +20745,7 @@
             9717,
             9836
         ],
-<<<<<<< HEAD
         "execution_time": 0.06970039999578148
-=======
-        "execution_time": 0.2625274999991234
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -21433,11 +21161,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.10210969999752706
-=======
-        "execution_time": 0.2668880999990506
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -21639,11 +21363,7 @@
             9818,
             9917
         ],
-<<<<<<< HEAD
         "execution_time": 0.07096859999728622
-=======
-        "execution_time": 0.14631939999890164
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -22059,11 +21779,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.10207399999490008
-=======
-        "execution_time": 0.1483012000026065
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -22265,11 +21981,7 @@
             9763,
             9874
         ],
-<<<<<<< HEAD
         "execution_time": 0.07069429999683052
-=======
-        "execution_time": 0.09190800000214949
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -22685,11 +22397,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.10456180000619497
-=======
-        "execution_time": 0.135366200000135
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -22891,11 +22599,7 @@
             9827,
             9954
         ],
-<<<<<<< HEAD
         "execution_time": 0.07219269999768585
-=======
-        "execution_time": 0.09849600000234204
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -23311,11 +23015,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.10257340000680415
-=======
-        "execution_time": 0.20553749999817228
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -23515,11 +23215,7 @@
             9764,
             9859
         ],
-<<<<<<< HEAD
         "execution_time": 0.07043430000339868
-=======
-        "execution_time": 0.07604240000000573
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -23935,11 +23631,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.10452620000432944
-=======
-        "execution_time": 0.10543350000079954
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -24137,11 +23829,7 @@
             9741,
             9856
         ],
-<<<<<<< HEAD
         "execution_time": 0.07128969999757828
-=======
-        "execution_time": 0.11817360000350163
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -24557,11 +24245,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.10145170000032522
-=======
-        "execution_time": 0.15327500000057626
->>>>>>> main
     },
     {
         "function": "ackley",
@@ -24759,11 +24443,7 @@
             9757,
             9860
         ],
-<<<<<<< HEAD
         "execution_time": 0.07003280000208179
-=======
-        "execution_time": 0.11239350000323611
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -25179,11 +24859,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.09824519999529002
-=======
-        "execution_time": 0.16786839999986114
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -25379,11 +25055,7 @@
             9734,
             9861
         ],
-<<<<<<< HEAD
         "execution_time": 0.06597049999982119
-=======
-        "execution_time": 0.1296333999998751
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -25799,11 +25471,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.09739370000170311
-=======
-        "execution_time": 0.1535844999998517
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -26005,11 +25673,7 @@
             9775,
             9874
         ],
-<<<<<<< HEAD
         "execution_time": 0.06579469999996945
-=======
-        "execution_time": 0.06669379999948433
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -26425,11 +26089,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.09919129999616416
-=======
-        "execution_time": 0.18350520000240067
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -26625,11 +26285,7 @@
             9774,
             9869
         ],
-<<<<<<< HEAD
         "execution_time": 0.06420419999631122
-=======
-        "execution_time": 0.057303800000227056
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -27045,11 +26701,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.09801349999906961
-=======
-        "execution_time": 0.11024429999815766
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -27245,11 +26897,7 @@
             9814,
             9917
         ],
-<<<<<<< HEAD
         "execution_time": 0.064948799998092
-=======
-        "execution_time": 0.08064350000131526
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -27665,11 +27313,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.09781220000149915
-=======
-        "execution_time": 0.11458260000290466
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -27865,11 +27509,7 @@
             9734,
             9837
         ],
-<<<<<<< HEAD
         "execution_time": 0.0647711999990861
-=======
-        "execution_time": 0.10712250000142376
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -28285,11 +27925,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.09852929999760818
-=======
-        "execution_time": 0.15226699999766424
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -28485,11 +28121,7 @@
             9810,
             9913
         ],
-<<<<<<< HEAD
         "execution_time": 0.0652771999957622
-=======
-        "execution_time": 0.13842680000016117
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -28905,11 +28537,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.09835749999911059
-=======
-        "execution_time": 0.1769343999985722
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -29107,11 +28735,7 @@
             9785,
             9888
         ],
-<<<<<<< HEAD
         "execution_time": 0.06550250000145752
-=======
-        "execution_time": 0.05455680000159191
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -29527,11 +29151,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.09798440000304254
-=======
-        "execution_time": 0.11141489999863552
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -29731,11 +29351,7 @@
             9760,
             9855
         ],
-<<<<<<< HEAD
         "execution_time": 0.06503840000368655
-=======
-        "execution_time": 0.13648640000246814
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -30151,11 +29767,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.09763899999961723
-=======
-        "execution_time": 0.1503121000023384
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -30349,11 +29961,7 @@
             9747,
             9842
         ],
-<<<<<<< HEAD
         "execution_time": 0.06463349999830825
-=======
-        "execution_time": 0.04961550000007264
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -30769,11 +30377,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.0970143000013195
-=======
-        "execution_time": 0.08846009999979287
->>>>>>> main
     },
     {
         "function": "griewank",
@@ -30971,11 +30575,7 @@
             9809,
             9912
         ],
-<<<<<<< HEAD
         "execution_time": 0.0649219000042649
-=======
-        "execution_time": 0.09040549999917857
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -31391,11 +30991,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.16081399999529822
-=======
-        "execution_time": 0.17250300000159768
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -31591,11 +31187,7 @@
             9769,
             9894
         ],
-<<<<<<< HEAD
         "execution_time": 0.12660320000577485
-=======
-        "execution_time": 0.1958541999993031
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -32011,11 +31603,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.15916870000364725
-=======
-        "execution_time": 0.22189520000029006
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -32217,11 +31805,7 @@
             9827,
             9930
         ],
-<<<<<<< HEAD
         "execution_time": 0.12741539999842644
-=======
-        "execution_time": 0.21411349999834783
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -32637,11 +32221,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.16095419999328442
-=======
-        "execution_time": 0.2236239999983809
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -32837,11 +32417,7 @@
             9762,
             9873
         ],
-<<<<<<< HEAD
         "execution_time": 0.12452829999529058
-=======
-        "execution_time": 0.15860860000248067
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -33257,11 +32833,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.16079090000130236
-=======
-        "execution_time": 0.17963740000050166
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -33457,11 +33029,7 @@
             9765,
             9868
         ],
-<<<<<<< HEAD
         "execution_time": 0.1272746000031475
-=======
-        "execution_time": 0.20460239999738405
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -33877,11 +33445,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.16041530000075
-=======
-        "execution_time": 0.23198270000284538
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -34077,11 +33641,7 @@
             9728,
             9839
         ],
-<<<<<<< HEAD
         "execution_time": 0.12643389999720966
-=======
-        "execution_time": 0.2712428999984695
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -34497,11 +34057,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.16143079999892507
-=======
-        "execution_time": 0.23680550000062794
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -34697,11 +34253,7 @@
             9754,
             9865
         ],
-<<<<<<< HEAD
         "execution_time": 0.12618060000386322
-=======
-        "execution_time": 0.1798791999972309
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -35117,11 +34669,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.159983799996553
-=======
-        "execution_time": 0.19512739999845508
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -35319,11 +34867,7 @@
             9825,
             9928
         ],
-<<<<<<< HEAD
         "execution_time": 0.12519369999790797
-=======
-        "execution_time": 0.1891442999985884
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -35739,11 +35283,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.16005869999935385
-=======
-        "execution_time": 0.19028820000312408
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -35939,11 +35479,7 @@
             9769,
             9872
         ],
-<<<<<<< HEAD
         "execution_time": 0.12483249999786494
-=======
-        "execution_time": 0.16785489999892889
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -36359,11 +35895,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.15791329999774462
-=======
-        "execution_time": 0.18582249999963096
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -36559,11 +36091,7 @@
             9816,
             9915
         ],
-<<<<<<< HEAD
         "execution_time": 0.12456139999994775
-=======
-        "execution_time": 0.1373526999996102
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -36979,11 +36507,7 @@
             9950,
             10000
         ],
-<<<<<<< HEAD
         "execution_time": 0.1606233000056818
-=======
-        "execution_time": 0.18400609999662265
->>>>>>> main
     },
     {
         "function": "schwefel",
@@ -37177,10 +36701,6 @@
             9792,
             9895
         ],
-<<<<<<< HEAD
         "execution_time": 0.12430889999814099
-=======
-        "execution_time": 0.2128143000009004
->>>>>>> main
     }
 ]
