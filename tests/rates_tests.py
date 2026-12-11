@@ -7,7 +7,7 @@ from benchmarks.rastrigin import rastrigin
 from benchmarks.ackley import ackley
 from benchmarks.schwefel import schwefel
 from benchmarks.griewank import griewank
-from operators_experiments import  crossover_two_point, crossover, crossover_uniform  , mutate_uniform , mutate_boundary
+from tests.operators_experiments import crossover_two_point, crossover, crossover_uniform, mutate_uniform, mutate_boundary
 import random
 
 if __name__ == "__main__" :

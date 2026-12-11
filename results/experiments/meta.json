@@ -1,0 +1,17 @@
+{
+  "python": "3.14.6",
+  "machine": "AMD64",
+  "total_runs": 480,
+  "wall_clock_s": 40.77,
+  "mean_run_time_s": 0.0847,
+  "pop_draw_us_per_run": 72.2,
+  "timer_scope": "engine.run_algorithm's own timer: initial population evaluation + all generations + all local search. Excludes drawing the initial random population.",
+  "config_default_step": {
+    "sphere": 0.1024,
+    "rosenbrock": 0.15,
+    "rastrigin": 0.1024,
+    "ackley": 0.15,
+    "griewank": 12.0,
+    "schwefel": 10.0
+  }
+}

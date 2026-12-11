@@ -1,0 +1,122 @@
+[
+  {
+    "dims": 2,
+    "method": "coordinate",
+    "seed": 1,
+    "reserved_cost_per_call": 13,
+    "actual_evaluations": 9906,
+    "generations": 88,
+    "best_fitness": 7.13293562224441e-07,
+    "time_s": 0.056
+  },
+  {
+    "dims": 2,
+    "method": "coordinate",
+    "seed": 2,
+    "reserved_cost_per_call": 13,
+    "actual_evaluations": 9915,
+    "generations": 91,
+    "best_fitness": 6.64032428702784e-07,
+    "time_s": 0.0569
+  },
+  {
+    "dims": 2,
+    "method": "coordinate",
+    "seed": 3,
+    "reserved_cost_per_call": 13,
+    "actual_evaluations": 9870,
+    "generations": 88,
+    "best_fitness": 1.437127621718966e-06,
+    "time_s": 0.054
+  },
+  {
+    "dims": 2,
+    "method": "diagonal",
+    "seed": 1,
+    "reserved_cost_per_call": 13,
+    "actual_evaluations": 9878,
+    "generations": 88,
+    "best_fitness": 6.284608827478553e-07,
+    "time_s": 0.0642
+  },
+  {
+    "dims": 2,
+    "method": "diagonal",
+    "seed": 2,
+    "reserved_cost_per_call": 13,
+    "actual_evaluations": 9907,
+    "generations": 91,
+    "best_fitness": 2.5140240169004943e-07,
+    "time_s": 0.0649
+  },
+  {
+    "dims": 2,
+    "method": "diagonal",
+    "seed": 3,
+    "reserved_cost_per_call": 13,
+    "actual_evaluations": 9874,
+    "generations": 88,
+    "best_fitness": 1.437127621718966e-06,
+    "time_s": 0.0638
+  },
+  {
+    "dims": 10,
+    "method": "coordinate",
+    "seed": 1,
+    "reserved_cost_per_call": 61,
+    "actual_evaluations": 9612,
+    "generations": 16,
+    "best_fitness": 0.0038981645718960544,
+    "time_s": 0.0488
+  },
+  {
+    "dims": 10,
+    "method": "coordinate",
+    "seed": 2,
+    "reserved_cost_per_call": 61,
+    "actual_evaluations": 9610,
+    "generations": 16,
+    "best_fitness": 0.0066958531211543226,
+    "time_s": 0.0483
+  },
+  {
+    "dims": 10,
+    "method": "coordinate",
+    "seed": 3,
+    "reserved_cost_per_call": 61,
+    "actual_evaluations": 9513,
+    "generations": 16,
+    "best_fitness": 0.00589650068782982,
+    "time_s": 0.0458
+  },
+  {
+    "dims": 10,
+    "method": "diagonal",
+    "seed": 1,
+    "reserved_cost_per_call": 3073,
+    "actual_evaluations": 50,
+    "generations": 0,
+    "best_fitness": 28.32857448658748,
+    "time_s": 0.0002
+  },
+  {
+    "dims": 10,
+    "method": "diagonal",
+    "seed": 2,
+    "reserved_cost_per_call": 3073,
+    "actual_evaluations": 50,
+    "generations": 0,
+    "best_fitness": 37.78493413332721,
+    "time_s": 0.0002
+  },
+  {
+    "dims": 10,
+    "method": "diagonal",
+    "seed": 3,
+    "reserved_cost_per_call": 3073,
+    "actual_evaluations": 50,
+    "generations": 0,
+    "best_fitness": 25.126030310119017,
+    "time_s": 0.0002
+  }
+]
