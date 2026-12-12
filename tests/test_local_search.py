@@ -77,3 +77,26 @@ def test_local_search_at_optimum():
 
     assert result == optimum
     assert evaluations >= 1
+
+def test_t01_normal_case():
+    start = [1.2, 1.2]
+    point, evaluations = local_search(start, ackley, -5, 10)
+    assert point == [0.9, 0.9]
+    assert round(ackley(point), 4) == 3.7672
+    assert evaluations == 13
+    assert start == [1.2, 1.2]
+
+
+def test_t02_edge_case():
+    start = [9.95, 2.0]
+    point, evaluations = local_search(start, ackley, -5, 10)
+    assert point == [9.95, 2.0]
+    assert evaluations == 4
+
+
+def test_t03_reference():
+    start = [0.0, 0.0]
+    point, evaluations = local_search(start, ackley, -5, 10)
+    assert point == [0.0, 0.0]
+    assert ackley(point) < 1e-9
+    assert evaluations == 5    
