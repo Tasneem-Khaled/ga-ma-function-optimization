@@ -1,33 +1,3 @@
-"""Run every local-search experiment for the GA / MA project and write all outputs.
-
-ONE COMMAND, from the repo root:
-
-    python -m experiments.local_search_experiments
-
-Takes about 20-30 seconds on a laptop and needs numpy, pandas, matplotlib and
-scipy. It runs 480 experiments with the project's own code and writes into
-results/experiments/:
-
-    raw_runs.csv        one row per run, the 14 columns the team guide asks for
-    summary.csv         mean, best, worst, sample SD, mean time, mean evaluations
-    paired_tests.csv    per benchmark: wins and a Wilcoxon p-value for each pair
-    dimension_check.json  what happens to each variant at 10 dimensions
-    fig1_methods.png  fig2_step.png  fig3_iters.png  fig4_seed_spread.png
-    meta.json           timing context for the write-up
-
-What is run (all six benchmarks, seeds 1-10, config.py unchanged):
-
-  1. Method      GA with no local search, MA + coordinate search, MA + diagonal search
-  2. Step size   coordinate search at the config default, 0.05, 0.15, 0.30
-  3. Iterations  coordinate search at 1, 3 (default), 5
-
-GA and every MA variant of a given (benchmark, seed) start from the same initial
-population, because the population is built once from random.Random(seed) and
-shared, exactly as main.py does. Local search cost is charged inside the same
-10 000 evaluation budget by engine.run_algorithm. Wall-clock time per run comes
-from the engine's own timer.
-"""
-
 import json
 import os
 import platform
