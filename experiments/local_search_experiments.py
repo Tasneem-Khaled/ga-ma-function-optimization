@@ -1,33 +1,3 @@
-"""Run every local-search experiment for the GA / MA project and write all outputs.
-
-ONE COMMAND, from the repo root:
-
-    python -m experiments.local_search_experiments
-
-Takes about 20-30 seconds on a laptop and needs numpy, pandas, matplotlib and
-scipy. It runs 480 experiments with the project's own code and writes into
-results/experiments/:
-
-    raw_runs.csv        one row per run, the 14 columns the team guide asks for
-    summary.csv         mean, best, worst, sample SD, mean time, mean evaluations
-    paired_tests.csv    per benchmark: wins and a Wilcoxon p-value for each pair
-    dimension_check.json  what happens to each variant at 10 dimensions
-    fig1_methods.png  fig2_step.png  fig3_iters.png  fig4_seed_spread.png
-    meta.json           timing context for the write-up
-
-What is run (all six benchmarks, seeds 1-10, config.py unchanged):
-
-  1. Method      GA with no local search, MA + coordinate search, MA + diagonal search
-  2. Step size   coordinate search at the config default, 0.05, 0.15, 0.30
-  3. Iterations  coordinate search at 1, 3 (default), 5
-
-GA and every MA variant of a given (benchmark, seed) start from the same initial
-population, because the population is built once from random.Random(seed) and
-shared, exactly as main.py does. Local search cost is charged inside the same
-10 000 evaluation budget by engine.run_algorithm. Wall-clock time per run comes
-from the engine's own timer.
-"""
-
 import json
 import os
 import platform
@@ -45,26 +15,25 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
-import config  # noqa: E402
-from engine import run_algorithm  # noqa: E402
-from local_search import local_search  # noqa: E402
-from population import population  # noqa: E402
-from local_search import diagonal_search  # noqa: E402
+import config 
+from engine import run_algorithm  
+from local_search import local_search 
+from population import population 
+from local_search import diagonal_search  
 
-from benchmarks.sphere import sphere  # noqa: E402
-from benchmarks.rosenbrock import rosenbrock  # noqa: E402
-from benchmarks.rastrigin import rastrigin  # noqa: E402
-from benchmarks.ackley import ackley  # noqa: E402
-from benchmarks.griewank import griewank  # noqa: E402
-from benchmarks.schwefel import schwefel  # noqa: E402
+from benchmarks.sphere import sphere 
+from benchmarks.rosenbrock import rosenbrock  
+from benchmarks.rastrigin import rastrigin  
+from benchmarks.ackley import ackley 
+from benchmarks.griewank import griewank  
+from benchmarks.schwefel import schwefel 
 
 FUNCTIONS = {"sphere": sphere, "rosenbrock": rosenbrock, "rastrigin": rastrigin,
              "ackley": ackley, "griewank": griewank, "schwefel": schwefel}
 BENCHMARKS = list(FUNCTIONS)
 OUT = os.path.join(ROOT, "results", "experiments")
 
-# "step": None means the config default, LS_STEP_FRACTION * (upper - lower),
-# which is what main.py passes. "iters": None means LS_ITERATIONS.
+
 CONFIGS = [
     dict(key="GA", block="method", algorithm="GA", method="none",
          ls_func=None, step=None, iters=None, label="GA, no local search"),
@@ -96,7 +65,7 @@ def local_cost(method, dims, iters):
     if method == "coordinate":
         return 1 + 2 * dims * iters
     if method == "diagonal":
-        return 1 + (2 ** dims) * iters   # every sign combination, per iteration
+        return 1 + (2 ** dims) * iters   
     return None
 
 
@@ -189,7 +158,7 @@ def paired_table(raw):
             fa, fb = sub[a], sub[b]
             diff = fa - fb
             if (diff == 0).all():
-                p = 1.0          # every seed identical (same configuration): no test needed
+                p = 1.0          
             else:
                 with warnings.catch_warnings():
                     warnings.simplefilter("ignore")
@@ -285,7 +254,7 @@ def plot_seed_spread(raw):
 
 
 def dimension_check(dims=(2, 10), seeds=(1, 2, 3)):
-    """Same configuration at d = 2 and d = 10 on sphere (guide fairness point 3)."""
+  
     rows = []
     low, high = config.BOUNDS["sphere"]
     for d in dims:
@@ -412,7 +381,7 @@ def main():
     with open(os.path.join(OUT, "meta.json"), "w") as fh:
         json.dump(meta, fh, indent=2)
 
-    # ---------------- terminal summary ----------------
+   
     def s_row(key, bench):
         r = summary[(summary["config"] == key) & (summary["benchmark"] == bench)].iloc[0]
         return r
