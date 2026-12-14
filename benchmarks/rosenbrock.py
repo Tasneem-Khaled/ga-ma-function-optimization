@@ -13,6 +13,6 @@ def rosenbrock(x: list[float]) -> float:
 
 
 if __name__ == "__main__":
-    assert rosenbrock([1.0, 1.0]) == 0.0      # reference point
-    assert rosenbrock([0.0, 0.0]) == 1.0      # second check
+    assert rosenbrock([1.0, 1.0]) == 0.0     
+    assert rosenbrock([0.0, 0.0]) == 1.0      
     print("Rosenbrock tests passed")

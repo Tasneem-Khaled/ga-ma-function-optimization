@@ -3,7 +3,7 @@ from experiments.experiment_runner import run_experiments
 if __name__ == "__main__":
     settings = []
     for alg in ["GA","MA"]:
-        # d=5 for every crossover method, so two internal cuts are possible.
+        
         for method in ["single_point","two_point","arithmetic","uniform"]:
             settings.append(("crossover_method",method,alg,dict(crossover_method=method,dimensions=5)))
         for method in ["gaussian","uniform","boundary"]:

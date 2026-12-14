@@ -4,8 +4,6 @@ import time
 import random
 
 from selection import tournament_selection,rank_selection
-# from operators import crossover,mutate
-# from tests.operators_experiments import mutate_uniform,mutate_boundary,crossover_two_point,crossover_arithmetic,crossover_uniform
 from operators import mutate, crossover_arithmetic
 from tests.operators_experiments import crossover, mutate_uniform, mutate_boundary, crossover_two_point, crossover_uniform
 from local_search import local_search
@@ -16,10 +14,10 @@ def fitness(objective_func, population):
 def elitism(population, scores, elitism_rate):
     graded = sorted([(scores[i], population[i]) for i in range(len(population))])
     elitism_individuals = int(len(population) * elitism_rate)
-    return [individual[1].copy() for individual in graded[:elitism_individuals]] # best individuals mn el population
+    return [individual[1].copy() for individual in graded[:elitism_individuals]] 
 
 def evolve(population, scores, objective_func, elitism_rate, tournament_size, low, high, sigma, mutation_rate,crossover_rate, rng,
-           #MA parameters
+         
            use_local_search=False, step_size=None, max_iterations=3,crossover_method="single_point",mutation_method="gaussian"
            ,local_search_rate=1.0,local_search_func=local_search,selection_method="tournament"):
     elites = elitism(population, scores, elitism_rate)
@@ -40,7 +38,7 @@ def evolve(population, scores, objective_func, elitism_rate, tournament_size, lo
             parents = rank_selection(population,fitness_fn,2,rng)
         else:
             raise ValueError("Invalid selection method")
-        parent1, parent2 = parents #packing and unpacking tuples ;)
+        parent1, parent2 = parents 
         if crossover_method == "single_point":
             child1, child2 = crossover(parent1,parent2,crossover_rate,rng)
         elif crossover_method == "two_point":
@@ -51,8 +49,7 @@ def evolve(population, scores, objective_func, elitism_rate, tournament_size, lo
             child1, child2 = crossover_uniform(parent1,parent2,crossover_rate,rng)
         else:
             raise ValueError("Invalid crossover method")
-        # mutated_child1 = mutate(child1,low, high, sigma,mutation_rate,rng)
-        # mutated_child2 = mutate(child2,low, high, sigma, mutation_rate,rng)
+       
         if mutation_method == "gaussian":
             mutated_child1 = mutate(child1, low, high, sigma,mutation_rate,rng)
             mutated_child2 = mutate(child2, low, high, sigma,mutation_rate,rng)
@@ -65,15 +62,13 @@ def evolve(population, scores, objective_func, elitism_rate, tournament_size, lo
 
         else:
             raise ValueError("Invalid mutation method")
-        # children.append(mutated_child1)
-        # children.append(mutated_child2)
-        # adding local search (extra step for ma algo)
+    
         for mutated_child in [mutated_child1, mutated_child2]:
             if len(children) == children_count:
                 break
 
             if len(children) in local_search_indices:
-                # improved_child, local_ev = local_search(mutated_child, objective_func,low, high, step_size, max_iterations)
+
                 improved_child, local_ev = local_search_func(mutated_child, objective_func,low, high, step_size, max_iterations)
                 evaluations += local_ev
                 children.append(improved_child)
@@ -83,7 +78,7 @@ def evolve(population, scores, objective_func, elitism_rate, tournament_size, lo
     return (elites + children[:children_count]), evaluations
 
 def run_algorithm(population, objective_func,generations, elitism_rate,tournament_size, low, high,sigma, mutation_rate,
-                  # if ma algo
+                 
                   use_local_search=False,step_size=None, max_iterations=3,max_evaluations=None,crossover_rate=0.9,rng=None,
                   crossover_method="single_point",mutation_method="gaussian",
                   local_search_rate=1.0,local_search_func=local_search,initial_evaluations=0,local_search_max_evals=None,survivor_method="elitist",selection_method="tournament"):
@@ -137,7 +132,7 @@ def run_algorithm(population, objective_func,generations, elitism_rate,tournamen
         evaluations += local_ev
         scores = fitness(objective_func, population)
         evaluations += len(population)
-        # reuse parent scores to avoid extra evaluations
+        
         if survivor_method == "best_of_both":
             candidates = old_population + population
             candidate_scores = old_scores + scores

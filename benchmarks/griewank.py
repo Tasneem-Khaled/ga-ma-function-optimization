@@ -1,7 +1,6 @@
-# %% py to import
 import math
-BOUNDS = (-600, 600) # (lower, upper)
-REFERENCE_F = 0.0 #global min
+BOUNDS = (-600, 600) 
+REFERENCE_F = 0.0 
 
 def reference_x(d):
     return [0.0] * d
@@ -12,8 +11,8 @@ def griewank(x):
     for i, xi in enumerate(x, start=1):
         product *= math.cos(xi / math.sqrt(i))
     return 1 + (summation / 4000) - product
-# %%
+
 if __name__ == "__main__":
-    print(griewank([2, 1])) #parent testcase
-    print(griewank([0.5, 0])) # improved child with mutation & local search
-    print(griewank([0, 0])) # optimal (global min)
+    print(griewank([2, 1])) 
+    print(griewank([0.5, 0])) 
+    print(griewank([0, 0])) 

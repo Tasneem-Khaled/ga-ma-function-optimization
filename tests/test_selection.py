@@ -8,7 +8,6 @@ def rosenbrock(x):
 
 
 def make_pop():
-    # same population as the manual example: P1, P2, P3, P4
     return [[0, 0], [1, 2], [-1, 1], [2, 2]]
 
 
@@ -29,7 +28,7 @@ def test_T01_normal_number_of_parents():
 def test_T02_edge_full_tournament_returns_best():
     parents = tournament_selection(make_pop(), rosenbrock, 10,
                                    tournament_size=4, rng=random.Random(1))
-    assert all(p == [0, 0] for p in parents)  # P1 is always the best
+    assert all(p == [0, 0] for p in parents)  
 
 
 def test_T03_parents_are_independent_copies():
@@ -52,8 +51,8 @@ def test_T05_probabilities_match_manual_trace():
     rank = rank_selection(make_pop(), rosenbrock, n, rng=random.Random(0))
     tour = tournament_selection(make_pop(), rosenbrock, n,
                                 tournament_size=2, rng=random.Random(0))
-    assert abs(rank.count([0, 0]) / n - 0.4) < 0.02   # manual: 4/10
-    assert abs(tour.count([0, 0]) / n - 0.5) < 0.02   # manual: 3 of 6 pairs contain P1
+    assert abs(rank.count([0, 0]) / n - 0.4) < 0.02  
+    assert abs(tour.count([0, 0]) / n - 0.5) < 0.02  
 
 
 if __name__ == "__main__":

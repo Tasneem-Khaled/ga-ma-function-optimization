@@ -61,7 +61,7 @@ RAW_COLUMNS = ["run_id", "benchmark", "algorithm", "seed", "method", "parameters
 
 
 def local_cost(method, dims, iters):
-    """Worst-case evaluations one local-search call can spend, as the engine needs."""
+
     if method == "coordinate":
         return 1 + 2 * dims * iters
     if method == "diagonal":
@@ -136,7 +136,7 @@ def summarise(raw):
 
 
 def paired_table(raw):
-    """Wins and Wilcoxon p per benchmark, pairing runs that share a seed."""
+
     from scipy.stats import wilcoxon
 
     wide = raw.pivot_table(index=["benchmark", "seed"], columns="_config",
